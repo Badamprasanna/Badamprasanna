@@ -1,7 +1,7 @@
-- 👋 Hi, I’m @Badamprasanna
-- 👀 I’m interested in web development, cyber security 
+i- 👋 Hi, I’m @Badamprasanna
+- 👀 I’m interested in data analyst, cyber security 
 - 🌱 I’m currently learning cyber security 
-- 💞️ I’m looking to collaborate on web development, cyber security,cloub computing 
+- 💞️ I’m looking to collaborate on Data analyst, cyber security,cloub computing 
 - 📫 How to reach me prasannabadam774@gmail.com
 - 😄 Pronouns: 
 - ⚡ Fun fact: 
